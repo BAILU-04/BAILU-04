@@ -1,6 +1,6 @@
 # 你好，我是柴佳丽 👋
 
-[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/portfolio-launch.svg?v=20261019-animated)](https://bailu-04.github.io/)
+[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/023ea7fc40c488b2904477a1e43f2c6403be4864/assets/portfolio-launch.svg)](https://bailu-04.github.io/)
 
 <p align="center"><sub>终端动画会自动播放 · 点击进入柴佳丽的个人网站</sub></p>
 
