@@ -32,7 +32,7 @@
     .r-cta { animation-name: cta-row; }
     .type-who { transform-origin: 0 0; animation: type-who 16s steps(6, end) infinite; }
     .type-cat { transform-origin: 0 0; animation: type-cat 16s steps(12, end) infinite; }
-    .type-open { transform-origin: 0 0; animation: type-open 16s steps(14, end) infinite; }
+    .type-open { transform-origin: 0 0; animation: type-open 16s steps(13, end) infinite; }
     .cursor { animation: blink 1s steps(1, end) infinite; }
     .arrow { animation: nudge 1.8s ease-in-out infinite; }
     @keyframes title-row { 0%, 1% { opacity: 0; } 3%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
@@ -58,7 +58,7 @@
   <defs>
     <clipPath id="who-reveal"><rect class="type-who" x="0" y="-28" width="81" height="40"/></clipPath>
     <clipPath id="cat-reveal"><rect class="type-cat" x="0" y="-28" width="161" height="40"/></clipPath>
-    <clipPath id="open-reveal"><rect class="type-open" x="0" y="-28" width="188" height="40"/></clipPath>
+    <clipPath id="open-reveal"><rect class="type-open" x="0" y="-28" width="175" height="40"/></clipPath>
   </defs>
   <rect class="window" x="1" y="1" width="1198" height="648" rx="19"/>
   <path class="bar" d="M20 2h1160a18 18 0 0 1 18 18v39H2V20A18 18 0 0 1 20 2z"/>
@@ -66,28 +66,28 @@
   <circle cx="31" cy="31" r="8" fill="#ef6864"/>
   <circle cx="59" cy="31" r="8" fill="#efbf55"/>
   <circle cx="87" cy="31" r="8" fill="#54b879"/>
-  <text class="mono meta" x="600" y="37" text-anchor="middle">junhao@studio — 柴佳丽 — 100×30</text>
+  <text class="mono meta" x="600" y="37" text-anchor="middle">BAILU@studio — 柴佳丽 — 100×30</text>
   <g class="mono">
-    <text class="heading row r-title" x="60" y="112">Junhao OS v1.0 · Personal Workspace</text>
+    <text class="heading row r-title" x="60" y="112">BAILU OS v1.0 · Personal Workspace</text>
     <text class="body row r-boot-one" x="60" y="157">[ <tspan class="ok">OK</tspan> ] 载入 macOS 工具与浏览器扩展</text>
     <text class="body row r-boot-two" x="60" y="194">[ <tspan class="ok">OK</tspan> ] 载入交互网页、可复用 Skill 与小游戏</text>
 
     <g class="row r-who">
-      <text class="prompt" x="60" y="247">junhao@studio ~ %</text>
-      <g transform="translate(307 247)"><text class="command" clip-path="url(#who-reveal)">whoami</text></g>
+      <text class="prompt" x="60" y="247">BAILU@studio ~ %</text>
+      <g transform="translate(293 247)"><text class="command" clip-path="url(#who-reveal)">whoami</text></g>
     </g>
     <text class="name row r-name" x="60" y="285">柴佳丽</text>
 
     <g class="row r-cat">
-      <text class="prompt" x="60" y="338">junhao@studio ~ %</text>
-      <g transform="translate(307 338)"><text class="command" clip-path="url(#cat-reveal)">cat about.md</text></g>
+      <text class="prompt" x="60" y="338">BAILU@studio ~ %</text>
+      <g transform="translate(293 338)"><text class="command" clip-path="url(#cat-reveal)">cat about.md</text></g>
     </g>
     <text class="projects row r-projects" x="60" y="377">Pop / 万能说客 Wild Talker / Glass UI</text>
     <text class="directions row r-directions" x="60" y="413">macOS 工具 · 浏览器翻译 · 交互网页 · Skill · 小游戏</text>
 
     <g class="row r-open">
-      <text class="prompt" x="60" y="467">junhao@studio ~ %</text>
-      <g transform="translate(307 467)"><text class="command" clip-path="url(#open-reveal)">open junhao.os</text></g>
+      <text class="prompt" x="60" y="467">BAILU@studio ~ %</text>
+      <g transform="translate(293 467)"><text class="command" clip-path="url(#open-reveal)">open BAILU.os</text></g>
     </g>
     <g class="row r-ready">
       <text class="ready" x="60" y="507">WORKSPACE READY <tspan class="cursor">▌</tspan></text>

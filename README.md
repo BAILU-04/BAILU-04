@@ -1,6 +1,6 @@
-# 你好，我是柴佳丽 👋
+# 你好，我是柴佳丽（BAILU）👋
 
-[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/023ea7fc40c488b2904477a1e43f2c6403be4864/assets/portfolio-launch.svg)](https://bailu-04.github.io/)
+[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/portfolio-launch.svg?profile=bailu)](https://bailu-04.github.io/)
 
 <p align="center"><sub>终端动画会自动播放 · 点击进入柴佳丽的个人网站</sub></p>
 
@@ -8,7 +8,7 @@
 近期在做 AI 工作台、视频创作工具、个人助手和像素游戏。<br>
 从具体的使用场景出发，把想法做成可以打开、下载和体验的作品。
 
-🌐 [个人网站](https://bailu-04.github.io/) · 📕 [小红书](https://www.xiaohongshu.com/user/profile/60bcd4b20000000001002d49) · 🐙 [GitHub](https://github.com/BAILU-04)
+🌐 [个人网站](https://bailu-04.github.io/) · 🐙 [GitHub](https://github.com/BAILU-04)
 
 ---
 
@@ -41,8 +41,6 @@
 ---
 
 ## ✍️ Writing & notes
-
-📕 [在小红书找到我](https://www.xiaohongshu.com/user/profile/60bcd4b20000000001002d49)
 
 项目的使用说明、更新与实现记录，也整理在各自的仓库中。
 
