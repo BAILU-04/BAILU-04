@@ -1,6 +1,6 @@
 # 你好，我是柴佳丽（BAILU）👋
 
-[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/portfolio-launch.svg?profile=finpilot)](https://bailu-04.github.io/)
+[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/portfolio-launch.svg?profile=duskbell)](https://bailu-04.github.io/)
 
 <p align="center"><sub>终端动画会自动播放 · 点击进入柴佳丽的个人网站</sub></p>
 
@@ -30,10 +30,10 @@
 支持独立助手与多模型连接，提供桌面、浏览器界面及云端服务代码，目前为源码预览版。<br>
 [功能与运行说明](https://github.com/BAILU-04/MioBot#readme)
 
-🌲 [**Mosslume**](https://github.com/BAILU-04/Mosslume)<br>
-围绕探索、采集、制作与 AI 伙伴生活展开的像素生存建造游戏。<br>
-与拥有对话和事件记忆的伙伴建设营地，持续完善伙伴协作与探索体验，目前为开发中的可玩原型。<br>
-[实机画面与开发进展](https://github.com/BAILU-04/Mosslume#readme)
+🍲 [**暮钟食堂 · Duskbell Tavern**](https://github.com/BAILU-04/duskbell-tavern)<br>
+用 AI Coding 和 AIGC 制作的单人狩猎与餐厅经营游戏。<br>
+白天打到的食材决定今晚能卖哪些菜、每道能做几份。客人会给菜品和上菜速度打分，收店后可以把赚到的钱花在装备、食谱或招募员工上。<br>
+[在线试玩](https://bailu-04.github.io/duskbell-tavern/) · [玩法与实机画面](https://github.com/BAILU-04/duskbell-tavern#readme)
 
 更多作品 · [个人网站作品集](https://bailu-04.github.io/#works)
 
@@ -46,7 +46,7 @@
 - [AIPM Workbench · 产品设计与能力验证](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/PRODUCT.md)
 - [FinPilot AI · 局部改稿与样例评审](https://github.com/BAILU-04/FinPilot-AI/blob/main/docs/review.md)
 - [MioBot · 开发与验证说明](https://github.com/BAILU-04/MioBot/blob/main/docs/DEVELOPMENT.md)
-- [Mosslume · 实机进展与开发说明](https://github.com/BAILU-04/Mosslume/blob/main/docs/DEVELOPMENT.md)
+- [暮钟食堂 · 狩猎、出餐与顾客评价](https://github.com/BAILU-04/duskbell-tavern/blob/main/RELEASE_NOTES.md)
 
 ---
 
@@ -55,6 +55,6 @@
 - AI 产品设计与 Agent 工作流
 - 金融营销 AIGC 与内容审核体验
 - 个性化助手、记忆与任务体验
-- 像素游戏、AI 伙伴与交互设计
+- AI 游戏创作、经营玩法与交互设计
 
 ---

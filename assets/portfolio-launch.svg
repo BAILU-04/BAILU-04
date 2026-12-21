@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
   <title id="title">柴佳丽的个人工作台 · 点击进入网站</title>
-  <desc id="desc">柴佳丽的个人工作台。代表作品包括 FinPilot AI、AIPM Workbench、MioBot 和 Mosslume。点击终端进入个人网站。</desc>
+  <desc id="desc">柴佳丽的个人工作台。代表作品包括 FinPilot AI、AIPM Workbench、MioBot 和 暮钟食堂。点击终端进入个人网站。</desc>
   <style>
     :root { color-scheme: light; }
     .window { fill: #f8fafc; stroke: #d8e1ea; stroke-width: 2; }
@@ -70,7 +70,7 @@
   <g class="mono">
     <text class="heading row r-title" x="60" y="112">BAILU OS v1.0 · Personal Workspace</text>
     <text class="body row r-boot-one" x="60" y="157">[ <tspan class="ok">OK</tspan> ] 载入金融营销 AIGC 与 Agent 工作台</text>
-    <text class="body row r-boot-two" x="60" y="194">[ <tspan class="ok">OK</tspan> ] 载入个人助手、像素游戏与实用工具</text>
+    <text class="body row r-boot-two" x="60" y="194">[ <tspan class="ok">OK</tspan> ] 载入个人助手、经营游戏与实用工具</text>
 
     <g class="row r-who">
       <text class="prompt" x="60" y="247">BAILU@studio ~ %</text>
@@ -82,8 +82,8 @@
       <text class="prompt" x="60" y="338">BAILU@studio ~ %</text>
       <g transform="translate(293 338)"><text class="command" clip-path="url(#cat-reveal)">cat about.md</text></g>
     </g>
-    <text class="projects row r-projects" x="60" y="377">FinPilot AI / AIPM Workbench / MioBot / Mosslume</text>
-    <text class="directions row r-directions" x="60" y="413">金融营销 AIGC · Agent 工作流 · 个人助手 · AI 伙伴游戏</text>
+    <text class="projects row r-projects" x="60" y="377">FinPilot AI / AIPM Workbench / MioBot / 暮钟食堂</text>
+    <text class="directions row r-directions" x="60" y="413">金融营销 AIGC · Agent 工作流 · 个人助手 · AI 游戏创作</text>
 
     <g class="row r-open">
       <text class="prompt" x="60" y="467">BAILU@studio ~ %</text>
