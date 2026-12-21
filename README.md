@@ -1,12 +1,11 @@
 # 你好，我是柴佳丽（BAILU）👋
 
-[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/portfolio-launch.svg?profile=bailu)](https://bailu-04.github.io/)
+[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/portfolio-launch.svg?profile=finpilot)](https://bailu-04.github.io/)
 
 <p align="center"><sub>终端动画会自动播放 · 点击进入柴佳丽的个人网站</sub></p>
 
-我围绕 AI 产品与 Agent 工作流做设计和开发。<br>
-近期在做 AI 工作台、视频创作工具、个人助手和像素游戏。<br>
-从具体的使用场景出发，把想法做成可以打开、下载和体验的作品。
+我做 AI 产品设计，关注金融营销内容创作、Agent 工作流和个人助手。<br>
+做 FinPilot AI 时，我从一次具体的改稿需求入手。运营选好了海报，怎样只换背景，保留原来的主体和排版？
 
 🌐 [个人网站](https://bailu-04.github.io/) · 🐙 [GitHub](https://github.com/BAILU-04)
 
@@ -14,17 +13,17 @@
 
 ## ⭐ Featured projects
 
-近期持续打磨的四个项目，从 Agent 执行、视频创作到个人助手与 AI 伙伴游戏。
+下面四个项目都附有体验入口或运行说明。
 
 🛠️ [**AIPM Workbench**](https://github.com/BAILU-04/AIPM-Workbench)<br>
 面向 AI 产品经理的 macOS AI Coding 与 Agent 工作台。<br>
 把需求讨论、文件、代码执行与产物放在同一个工作台，支持产品开发、公司调研和视频创作。<br>
 [产品介绍与任务回放](https://bailu-04.github.io/AIPM-Workbench/)
 
-🎬 [**CinePilot**](https://github.com/BAILU-04/FinPilot-AI)<br>
-面向漫剧与短片制作的 AI Video Agent Demo。<br>
-用节点画布组织故事、角色与分镜，逐镜修改与采用候选，再通过时间轴剪辑、编辑字幕并导出 MP4。<br>
-[功能与本地运行](https://github.com/BAILU-04/FinPilot-AI#readme)
+⛵ [**FinPilot AI**](https://github.com/BAILU-04/FinPilot-AI)<br>
+金融营销 AIGC 内容创作工作台。<br>
+用一场虚构的基金投教活动，体验文案选稿、海报局部修改、版本对比和视频分镜编排。复核后可以导出海报和文字稿。<br>
+[在线体验](https://bailu-04.github.io/FinPilot-AI/) · [产品设计](https://github.com/BAILU-04/FinPilot-AI/blob/main/docs/product.md)
 
 🤖 [**MioBot**](https://github.com/BAILU-04/MioBot)<br>
 把聊天、人设、记忆、联网和一次性提醒收进同一个界面的个人 AI 助手。<br>
@@ -45,7 +44,7 @@
 项目的使用说明、更新与实现记录，也整理在各自的仓库中。
 
 - [AIPM Workbench · 产品设计与能力验证](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/PRODUCT.md)
-- [CinePilot · 工作流与验证记录](https://github.com/BAILU-04/FinPilot-AI/blob/archive/cinepilot/docs/verification.md)
+- [FinPilot AI · 局部改稿与样例评审](https://github.com/BAILU-04/FinPilot-AI/blob/main/docs/review.md)
 - [MioBot · 开发与验证说明](https://github.com/BAILU-04/MioBot/blob/main/docs/DEVELOPMENT.md)
 - [Mosslume · 实机进展与开发说明](https://github.com/BAILU-04/Mosslume/blob/main/docs/DEVELOPMENT.md)
 
@@ -54,7 +53,7 @@
 ## About
 
 - AI 产品设计与 Agent 工作流
-- AI Coding 工作台与视频创作工具
+- 金融营销 AIGC 与内容审核体验
 - 个性化助手、记忆与任务体验
 - 像素游戏、AI 伙伴与交互设计
 
