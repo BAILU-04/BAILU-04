@@ -21,7 +21,7 @@
       <p>漫剧工作台</p>
       <p><a href="https://bailu-04.github.io/#case-cinepilot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/demos/cinepilot.gif" alt="CinePilot 操作录屏。修改《海岸列车》第一句字幕，连播四镜，再导出字幕。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-cinepilot"><img src="https://raw.githubusercontent.com/BAILU-04/CinePilot/b55fc34edbe45654935f72d43a333de62426d381/docs/readme/tryCase.svg" width="134" alt="试改一句字幕，进入作品集体验"></a></p>
-      <p align="left"><strong>改一句字幕，要重新生成画面吗？</strong><br>我把字幕和画面分开，让编导可以逐镜改稿，也能单独撤销某一镜的修改。</p>
+      <p align="left"><strong>改一句字幕，要重新生成画面吗？</strong><br>我把字幕和画面分开，让编导逐镜修改、单独撤销，还能直接导出字幕。</p>
       <p align="left"><strong>样片实测</strong>　《午后的窗边》沿用原画面改字幕，导出 1080p 成片。</p>
     </td>
     <td width="50%" align="center" valign="top">
@@ -29,7 +29,7 @@
       <p>AI 个人助手</p>
       <p><a href="https://bailu-04.github.io/#case-miobot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/demos/miobot.gif" alt="MioBot 操作录屏。更正称呼后开新对话，补充提醒时间，暂停、恢复任务并模拟通知送达。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-miobot"><img src="https://raw.githubusercontent.com/BAILU-04/MioBot/259312a2e577bb5aa2a963be4e196c822cdef6b4/docs/readme/tryCase.svg" width="134" alt="试设一条提醒，进入作品集体验"></a></p>
-      <p align="left"><strong>助手答应了，提醒就设好了吗？</strong><br>我让助手先核对时间，缺信息就追问。任务建好后才回复“已设置”。</p>
+      <p align="left"><strong>助手答应了，提醒就设好了吗？</strong><br>我让助手先问清缺失的时间，任务写入成功后才回复“已设置”。</p>
       <p align="left"><strong>跨端使用</strong>　电脑和手机共用同一条提醒，断线重连也不会重复创建。</p>
     </td>
   </tr>
@@ -40,14 +40,14 @@
       <p><a href="https://bailu-04.github.io/#case-aipm"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/demos/aipm.gif" alt="AIPM Workbench 操作录屏。比较两种缺失信息处理规则，核对待办并完成 PRD 验收。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-aipm"><img src="https://raw.githubusercontent.com/BAILU-04/AIPM-Workbench/3b4cb22d8caed9e4624cc02a3c523c9388e2d39a/docs/readme/tryCase.svg" width="134" alt="验收一份 PRD，进入作品集体验"></a></p>
       <p align="left"><strong>Agent 跑完了，产物就能交付吗？</strong><br>我梳理了 17 条需求，为六个研发阶段设计验收流程，区分“已运行”和“已验收”。</p>
-      <p align="left"><strong>版本验证</strong>　两次运行后，仍能查到旧版产物和待复核标记。</p>
+      <p align="left"><strong>版本验证</strong>　两次运行保留旧版产物，改写标准后需要重新确认。</p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3><a href="https://github.com/BAILU-04/Mosslume#readme">Mosslume</a></h3>
       <p>AI 伙伴生存建造游戏</p>
       <p><a href="https://bailu-04.github.io/#case-mosslume"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/demos/mosslume.gif" alt="Mosslume 操作录屏。安排伙伴制作 6 份面包，交谈后继续，助手配送，读档核对。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-mosslume"><img src="https://raw.githubusercontent.com/BAILU-04/Mosslume/fae74937751ab2e9a2e4659f2d3d2778b1da372e/docs/readme/tryCase.svg" width="134" alt="安排伙伴做面包，进入作品集体验"></a></p>
-      <p align="left"><strong>伙伴送来的面包，是新做的吗？</strong><br>我把搬运和制作分成两种指令，让玩家能分别核对新做了多少、送到了多少。</p>
+      <p align="left"><strong>伙伴送来的面包，是新做的吗？</strong><br>我把搬运和制作拆成两种指令，让玩家分别核对制作量和送达量。</p>
       <p align="left"><strong>实机验证</strong>　主工用了 12 份面粉，新做 6 份面包，助手送达 6 份。</p>
     </td>
   </tr>
