@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 328" width="360" height="328" role="img" aria-label="MioBot · 个人 AI 助手 · 看运行说明">
+<title>MioBot · 个人 AI 助手 · 看运行说明</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,Inter,Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#282539}.label{font-family:ui-monospace,Menlo,monospace;letter-spacing:2px;font-size:20px;font-weight:600}.violet{fill:#5544be}.white{fill:#fff}</style>
+
+ <rect x="1" y="1" width="358" height="326" rx="24" fill="#dff4eb"/>
+ <text x="25" y="43" style="fill:#1e705d;font-size:23px" class="label">03</text>
+ <g transform="translate(-232 4) scale(.84)" stroke="#282539" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-6 500 124)">
+ <path d="M490 81V50"/><circle cx="490" cy="48" r="11" fill="#ffcb61"/>
+ <rect x="399" y="101" width="183" height="53" rx="18" fill="#82bba6"/>
+ <rect x="413" y="71" width="153" height="110" rx="39" fill="#fcfff7"/>
+ <rect x="428" y="94" width="123" height="64" rx="28" fill="#313143"/>
+ <path d="M454 117v10m70-10v10" stroke="#9ee9c3" stroke-width="11"/>
+ <path d="M480 133q10 10 20 0" stroke="#9ee9c3" fill="none"/>
+ <path d="M413 181l3 14 12-14" stroke-width="3.5" fill="white"/>
+ </g></g>
+ <text x="180" y="228" font-size="40" font-weight="750" letter-spacing="-1.2" text-anchor="middle">MioBot</text>
+ <text x="180" y="284" font-size="29" style="fill:#1e705d" font-weight="600" text-anchor="middle">看运行说明 ↗</text>
+</svg>

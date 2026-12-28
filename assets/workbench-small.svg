@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 328" width="360" height="328" role="img" aria-label="AIPM Workbench · AI 产品工作台 · 看任务回放">
+<title>AIPM Workbench · AI 产品工作台 · 看任务回放</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,Inter,Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#282539}.label{font-family:ui-monospace,Menlo,monospace;letter-spacing:2px;font-size:20px;font-weight:600}.violet{fill:#5544be}.white{fill:#fff}</style>
+
+ <rect x="1" y="1" width="358" height="326" rx="24" fill="#ebe8ff"/>
+ <text x="25" y="43" style="fill:#614aca;font-size:23px" class="label">01</text>
+ <g transform="translate(-232 4) scale(.84)" stroke="#282539" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 500 123)">
+ <rect x="407" y="62" width="157" height="126" rx="15" fill="#8372de"/>
+ <rect x="399" y="54" width="157" height="126" rx="15" fill="#fcfaff"/>
+ <path d="M400 85h155"/><path d="M415 70h1m10 0h1m10 0h1" stroke-width="6"/>
+ <path d="M430 108l14 11-14 12m27-1h19" fill="none"/>
+ <path d="M430 152h58" stroke="#a297dc"/>
+ <rect x="490" y="101" width="85" height="86" rx="21" fill="#ffca69"/>
+ <path d="M532 115q1 28 29 29-28 2-29 29-3-27-29-29 27-2 29-29Z" fill="white"/>
+ </g></g>
+ <text x="180" y="228" font-size="35" font-weight="750" letter-spacing="-1.2" text-anchor="middle">AIPM Workbench</text>
+ <text x="180" y="284" font-size="29" style="fill:#614aca" font-weight="600" text-anchor="middle">看任务回放 ↗</text>
+</svg>

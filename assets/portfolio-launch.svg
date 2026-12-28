@@ -1,103 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
-  <title id="title">柴佳丽的个人工作台 · 点击进入网站</title>
-  <desc id="desc">柴佳丽的个人工作台。代表作品包括 CinePilot、AIPM Workbench、MioBot 和《暮钟食堂》。点击终端进入个人网站。</desc>
-  <style>
-    :root { color-scheme: light; }
-    .window { fill: #f8fafc; stroke: #d8e1ea; stroke-width: 2; }
-    .bar { fill: #f0f4f7; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace; }
-    .meta { fill: #8a9bab; font-size: 16px; letter-spacing: .5px; }
-    .heading { fill: #45586b; font-size: 25px; font-weight: 700; }
-    .body { fill: #576b7d; font-size: 22px; }
-    .prompt { fill: #4381c8; font-size: 22px; font-weight: 600; }
-    .command { fill: #405469; font-size: 22px; }
-    .ok { fill: #479c79; font-weight: 700; }
-    .name { fill: #344b60; font-size: 26px; font-weight: 700; }
-    .projects { fill: #4c6c8d; font-size: 23px; }
-    .directions { fill: #6a7d8e; font-size: 21px; }
-    .ready { fill: #479c79; font-size: 20px; font-weight: 600; }
-    .cta-text { fill: #3675bb; font-size: 21px; font-weight: 600; }
-    .hint { fill: #96a5b2; font-size: 14px; letter-spacing: 1px; }
-    .row { animation-duration: 16s; animation-timing-function: linear; animation-iteration-count: infinite; }
-    .r-title { animation-name: title-row; }
-    .r-boot-one { animation-name: boot-one; }
-    .r-boot-two { animation-name: boot-two; }
-    .r-who { animation-name: who-row; }
-    .r-name { animation-name: name-row; }
-    .r-cat { animation-name: cat-row; }
-    .r-projects { animation-name: projects-row; }
-    .r-directions { animation-name: directions-row; }
-    .r-open { animation-name: open-row; }
-    .r-ready { animation-name: ready-row; }
-    .r-cta { animation-name: cta-row; }
-    .type-who { transform-origin: 0 0; animation: type-who 16s steps(6, end) infinite; }
-    .type-cat { transform-origin: 0 0; animation: type-cat 16s steps(12, end) infinite; }
-    .type-open { transform-origin: 0 0; animation: type-open 16s steps(13, end) infinite; }
-    .cursor { animation: blink 1s steps(1, end) infinite; }
-    .arrow { animation: nudge 1.8s ease-in-out infinite; }
-    @keyframes title-row { 0%, 1% { opacity: 0; } 3%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes boot-one { 0%, 4% { opacity: 0; } 6%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes boot-two { 0%, 7% { opacity: 0; } 9%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes who-row { 0%, 12% { opacity: 0; } 13%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes name-row { 0%, 18% { opacity: 0; } 20%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes cat-row { 0%, 23% { opacity: 0; } 24%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes projects-row { 0%, 31% { opacity: 0; } 33%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes directions-row { 0%, 34% { opacity: 0; } 36%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes open-row { 0%, 39% { opacity: 0; } 40%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes ready-row { 0%, 47% { opacity: 0; } 49%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes cta-row { 0%, 50% { opacity: 0; } 53%, 93% { opacity: 1; } 97%, 100% { opacity: 0; } }
-    @keyframes type-who { 0%, 13% { transform: scaleX(0); } 17%, 97% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
-    @keyframes type-cat { 0%, 24% { transform: scaleX(0); } 30%, 97% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
-    @keyframes type-open { 0%, 40% { transform: scaleX(0); } 46%, 97% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
-    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
-    @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(7px); } }
-    @media (prefers-reduced-motion: reduce) {
-      .row, .type-who, .type-cat, .type-open, .cursor, .arrow { animation: none; opacity: 1; transform: none; }
-    }
-  </style>
-  <defs>
-    <clipPath id="who-reveal"><rect class="type-who" x="0" y="-28" width="81" height="40"/></clipPath>
-    <clipPath id="cat-reveal"><rect class="type-cat" x="0" y="-28" width="161" height="40"/></clipPath>
-    <clipPath id="open-reveal"><rect class="type-open" x="0" y="-28" width="175" height="40"/></clipPath>
-  </defs>
-  <rect class="window" x="1" y="1" width="1198" height="648" rx="19"/>
-  <path class="bar" d="M20 2h1160a18 18 0 0 1 18 18v39H2V20A18 18 0 0 1 20 2z"/>
-  <path d="M2 60h1196" stroke="#d8e1ea"/>
-  <circle cx="31" cy="31" r="8" fill="#ef6864"/>
-  <circle cx="59" cy="31" r="8" fill="#efbf55"/>
-  <circle cx="87" cy="31" r="8" fill="#54b879"/>
-  <text class="mono meta" x="600" y="37" text-anchor="middle">BAILU@studio — 柴佳丽 — 100×30</text>
-  <g class="mono">
-    <text class="heading row r-title" x="60" y="112">BAILU OS v1.0 · Personal Workspace</text>
-    <text class="body row r-boot-one" x="60" y="157">[ <tspan class="ok">OK</tspan> ] 载入AIGC 视频创作 与 Agent 工作台</text>
-    <text class="body row r-boot-two" x="60" y="194">[ <tspan class="ok">OK</tspan> ] 载入个人助手、经营游戏与实用工具</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 424" width="1280" height="424" role="img" aria-label="柴佳丽 BAILU · AI 产品设计 · UI 与交互体验 · 打开个人作品集">
+<title>柴佳丽 BAILU · AI 产品设计 · UI 与交互体验 · 打开个人作品集</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,Inter,Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#282539}.label{font-family:ui-monospace,Menlo,monospace;letter-spacing:2px;font-size:20px;font-weight:600}.violet{fill:#5544be}.white{fill:#fff}</style>
 
-    <g class="row r-who">
-      <text class="prompt" x="60" y="247">BAILU@studio ~ %</text>
-      <g transform="translate(293 247)"><text class="command" clip-path="url(#who-reveal)">whoami</text></g>
-    </g>
-    <text class="name row r-name" x="60" y="285">柴佳丽</text>
-
-    <g class="row r-cat">
-      <text class="prompt" x="60" y="338">BAILU@studio ~ %</text>
-      <g transform="translate(293 338)"><text class="command" clip-path="url(#cat-reveal)">cat about.md</text></g>
-    </g>
-    <text class="projects row r-projects" x="60" y="377">CinePilot / AIPM Workbench / MioBot / 暮钟食堂</text>
-    <text class="directions row r-directions" x="60" y="413">AIGC 视频创作 · Agent 工作流 · 个人助手 · AI 游戏创作</text>
-
-    <g class="row r-open">
-      <text class="prompt" x="60" y="467">BAILU@studio ~ %</text>
-      <g transform="translate(293 467)"><text class="command" clip-path="url(#open-reveal)">open BAILU.os</text></g>
-    </g>
-    <g class="row r-ready">
-      <text class="ready" x="60" y="507">WORKSPACE READY <tspan class="cursor">▌</tspan></text>
-      <text class="hint" x="1139" y="507" text-anchor="end">EXPLORE THE PROJECTS</text>
-    </g>
-
-    <g class="row r-cta">
-      <rect x="60" y="548" width="1080" height="58" rx="12" fill="#edf4fb" stroke="#d6e5f4"/>
-      <text class="cta-text" x="600" y="585" text-anchor="middle">点击终端，进入柴佳丽的个人网站</text>
-      <g class="arrow"><text class="cta-text" x="1085" y="585">→</text></g>
-    </g>
-  </g>
+ <rect x="2" y="2" width="1276" height="420" rx="34" fill="#fff8ed" stroke="#e8dccb" stroke-width="3"/>
+ <g transform="translate(647 0) scale(.94)"><style>
+  .outline{stroke:#282539;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke-width:2.8}
+  .eyes{transform-origin:347px 169px;animation:blink 6s infinite}
+  .steam{animation:steam 4s ease-in-out infinite}
+  .cursor{animation:cursor 7s ease-in-out infinite}
+  .spark{animation:glow 3s ease-in-out infinite}
+  @keyframes blink{0%,41%,45%,48%,52%,100%{transform:scaleY(1)}43%,50%{transform:scaleY(.06)}}
+  @keyframes steam{50%{transform:translateY(-8px);opacity:.3}}
+  @keyframes cursor{50%{transform:translate(-9px,6px)}}
+  @keyframes glow{50%{opacity:.52}}
+  @media(prefers-reduced-motion:reduce){.eyes,.steam,.spark,.cursor{animation:none}}
+</style>
+<defs>
+ <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#9a91ed" opacity=".46"/></pattern>
+ <linearGradient id="screen" x2=".9" y2="1"><stop stop-color="#e7e4ff"/><stop offset="1" stop-color="#bdb6ff"/></linearGradient>
+ <linearGradient id="ginger" x1=".45" y1=".2" x2=".54" y2="1"><stop stop-color="#ffb458"/><stop offset="1" stop-color="#ff954c"/></linearGradient>
+ <path id="sparkle" d="M0-17Q2-2 14 0Q2 2 0 17Q-2 2-14 0Q-2-2 0-17Z"/>
+</defs>
+<path fill="url(#dots)" d="M61 330C36 197 135 67 292 65C473 12 647 115 627 322L590 377H81Z"/>
+<ellipse cx="346" cy="389" rx="289" ry="21" fill="#9885bf" opacity=".16"/>
+<g class="outline">
+ <g fill="none" class="thin" stroke="#786bdb">
+  <path d="M118 195C114 151 157 105 203 123S200 170 178 134S193 48 262 48" stroke-dasharray="4 9"/>
+  <path d="m508 93 67-40" opacity=".9"/>
+  <path d="M494 142Q504 65 594 80" stroke-width="4"/>
+  <circle cx="575" cy="53" r="5" fill="#fffdfa"/><circle cx="508" cy="93" r="5" fill="#fffdfa"/>
+  <rect x="535" y="66" width="13" height="13" fill="#fffdfa" transform="rotate(-18 541 72)"/>
+ </g>
+ <g class="spark" stroke-width="3" fill="#ffcb4d">
+  <use href="#sparkle" x="166" y="64"/><use href="#sparkle" x="494" y="203"/>
+  <use href="#sparkle" x="73" y="236" transform="translate(14 44) scale(.81)"/>
+  <use href="#sparkle" x="597" y="121" transform="translate(210 42) scale(.65)" fill="#897aff"/>
+ </g>
+ <g transform="rotate(-10 111 143)">
+  <rect x="70" y="115" width="82" height="58" rx="13" fill="#292638"/>
+  <rect x="67" y="110" width="82" height="58" rx="13" fill="#ffcfda"/>
+  <path d="M91 144c-12-17 7-24 16-12 10-12 27-4 16 12l-16 12z" fill="#fc7191" stroke-width="3"/>
+  <path d="M86 102 80 91m19 9 1-13m-24 20-10-5" fill="none" class="thin"/>
+ </g>
+ <g class="cursor">
+  <path d="m555 99 7 52 13-12 17 18 9-8-16-19 16-5z" fill="#282539"/>
+  <path d="m552 94 7 52 13-12 17 18 9-8-16-19 16-5z" fill="#9a89ff"/>
+  <path d="m560 106 3 19" stroke="#fff" class="thin"/>
+ </g>
+ <!-- The cat's striped tail curves around the right of the screen. -->
+ <path d="M410 345q66 29 80-34c5-26-6-53 10-60 16-9 30 14 27 48-4 70-52 97-115 80z" fill="url(#ginger)"/>
+ <path class="thin" stroke="#b25324" d="m493 278 30-5m-28 19 30-4m-32 29 24 8m-28 5 23 9" stroke-width="7" opacity=".8"/>
+ <path d="M252 341c-2-90 22-134 99-139s121 64 114 136l-6 17-203-2Z" fill="#ff9d49"/>
+ <path d="M314 329c3-69 29-97 54-96 31 1 56 41 56 98" fill="#fff3ce" stroke="none"/>
+ <!-- Ears, forehead and cheeks -->
+ <path d="M237 139Q224 50 239 47q15-6 70 44 40-10 83 0 51-48 66-43 13 4 0 94c15 24 20 51-2 72-21 21-60 31-104 31-64 0-112-12-124-46q-10-29 9-60Z" fill="url(#ginger)"/>
+ <path d="M245 115q-5-34-1-51 12 5 40 32-21 4-39 19Zm170-18q16-19 36-31 2 22-3 48-15-11-33-17Z" fill="#ff9c97" stroke="#b64f30" stroke-width="3"/>
+ <g fill="#dc6c2a" stroke="none">
+  <path d="M310 93q8-2 17-3 3 33-5 34-7 0-12-31Zm30-4h18q-1 43-9 43t-9-43Zm31 1q9 0 16 3-5 32-13 31-7 0-3-34Z"/>
+  <path d="M235 151q34 7 32 13t-39 1zm-7 27q33-2 35 5t-33 8zm234-27q-34 7-32 13t38 1zm7 27q-33-2-35 5t32 8z"/>
+ </g>
+ <path fill="#fff0cf" stroke="none" d="M252 209q8-17 39-13c31 4 34-17 54-18 29-1 25 23 63 18 23-3 36 2 41 14-23 24-61 32-99 32-40 0-80-8-98-33Z"/>
+ <g stroke="none" fill="#ff7777"><ellipse cx="281" cy="191" rx="17" ry="9"/><ellipse cx="416" cy="191" rx="17" ry="9"/></g>
+ <g class="eyes" fill="#292638" stroke="none">
+  <ellipse cx="301" cy="169" rx="10" ry="14"/><ellipse cx="396" cy="169" rx="10" ry="14"/>
+  <circle cx="304" cy="164" r="3" fill="white"/><circle cx="399" cy="164" r="3" fill="white"/>
+ </g>
+ <path d="M342 182q6-5 13 0l-6 5z" fill="#342b31" class="thin"/>
+ <path d="M349 187v5c-5 8-14 6-17-1m17 1c6 8 14 6 17-1" stroke-width="3.6" fill="none"/>
+ <path d="m260 186-44-7m44 18-40 6m216-17 44-7m-43 18 39 7" fill="none" class="thin"/>
+ <!-- Desk -->
+ <path d="M37 372h596M60 387h530m16 0h17" fill="none"/>
+ <g transform="rotate(-6 586 284)">
+  <path fill="none" d="M585 302q-17-84-8-111m7 89q7-62 32-79m-32 67q-3-28-39-43"/>
+  <path fill="#75b890" d="M582 238c-27-3-45-44-27-65q7-8 15-1 25 24 12 66Z"/>
+  <path fill="#99d0a4" d="M589 255c-2-39 34-81 57-67 19 15-14 68-57 67Z"/>
+  <path fill="#99d0a4" d="M577 271c-33 2-69-40-50-55 15-12 45 9 50 55Z"/>
+  <path fill="#71bb94" d="M585 285q32-46 60-23c-3 23-27 29-60 23Z"/>
+  <path d="m565 196 14 38m42-20-31 39m-46-19 29 34" fill="none" class="thin"/>
+ </g>
+ <path d="m544 299 11 63q2 9 16 9h34q11 0 14-10l10-62Z" fill="#ffb8b9"/>
+ <path fill="#f48a8b" stroke="none" d="m550 310 9 48q1 8 9 9h38q7-1 9-6h-43l-4-51Z"/>
+ <rect x="539" y="288" width="95" height="23" rx="6" fill="#ffcfcb"/>
+ <path d="m580 338 6 5 9-11" fill="none" stroke-width="3"/>
+ <g class="steam" stroke-width="3" fill="none" stroke="#a57652">
+  <path d="M111 275q8-9 0-19t2-19m16 33q9-9 0-19t0-23"/>
+ </g>
+ <path d="M91 303q-42-11-34 23 6 18 41 15" fill="none" stroke-width="17"/>
+ <path d="M91 303q-42-11-34 23 6 18 41 15" fill="none" stroke="#ffda68" stroke-width="9"/>
+ <path d="M84 292q50-10 84 0l-5 56q-2 23-23 23h-27q-22-1-24-23Z" fill="#ffcf62"/>
+ <path d="M97 308l3 29" stroke="#fff8d1" stroke-width="6"/>
+ <ellipse cx="126" cy="293" rx="42" ry="7" fill="#985538" class="thin"/>
+ <path d="M118 336q11 11 22-1" fill="none" class="thin"/>
+ <circle cx="118" cy="326" r="2.7" fill="#312935" stroke="none"/><circle cx="139" cy="326" r="2.7" fill="#312935" stroke="none"/>
+ <!-- Laptop with a paw mark -->
+ <path d="M215 365 177 232q-3-16 11-16h227q13 0 16 13l33 136" fill="#8579d7"/>
+ <path d="M208 365 174 231q-3-15 10-15h222q13 0 16 13l33 136Z" fill="url(#screen)"/>
+ <path d="M186 226h211" stroke="white" stroke-opacity=".8" stroke-width="4"/>
+ <g transform="translate(310 288) rotate(-12)" fill="#fffefa" stroke="none">
+  <ellipse cx="-20" cy="-6" rx="6" ry="9" transform="rotate(-14 -20 -6)"/>
+  <ellipse cx="20" cy="-6" rx="6" ry="9" transform="rotate(14 20 -6)"/>
+  <ellipse cx="-7" cy="-17" rx="6" ry="9"/><ellipse cx="8" cy="-17" rx="6" ry="9"/>
+  <path d="M-17 10Q-4-9 6 1q19 13 10 21c-5 4-11-1-16-1-6 0-12 6-17 1-3-3-4-7 0-12Z"/>
+ </g>
+ <path d="M203 357h300q0 15-15 15H218q-13 0-15-15Z" fill="#e8e6ff"/>
+ <path d="M432 277c-11 5-11 28-1 37s27 5 34-6c10-14-2-40-18-40" fill="#fff0cf"/>
+ <path d="M438 304q-3 5-2 10m13-9q-3 4-3 11" fill="none" class="thin"/>
+ <g transform="translate(50 -4)">
+  <ellipse cx="444" cy="373" rx="64" ry="11" fill="#fffaf2" stroke-width="3.5"/>
+  <path d="M402 366q-1-11 7-22c-7-13 9-23 18-13q15-5 30-1c9-10 26-1 19 13q14 21 2 27-34 6-68 1-6-1-8-5Z" fill="#d78444" stroke-width="3.4"/>
+  <ellipse cx="443" cy="358" rx="12" ry="9" fill="#ffe3a8" stroke="none"/>
+  <path class="thin" d="m441 355 4 0-2 2zm2 2-3 4m3-4 3 4"/>
+  <circle cx="427" cy="352" r="2.7" fill="#302538" stroke="none"/><circle cx="459" cy="352" r="2.7" fill="#302538" stroke="none"/>
+ </g>
+</g></g>
+ <g transform="translate(67 0)">
+  <path d="M0 76h35" stroke="#5544be" stroke-width="5"/>
+  <text x="53" y="83" class="label violet">AI PRODUCT DESIGN</text>
+  <path d="M314 203q120-11 238-8" stroke="#ffca67" fill="none" stroke-width="17" stroke-linecap="round"/>
+  <text x="-4" y="197" font-weight="800" font-size="96" letter-spacing="-4">柴佳丽</text>
+  <text x="304" y="192" font-size="79" font-weight="800" letter-spacing="-2" class="violet">BAILU</text>
+  <text x="0" y="264" font-size="31" font-weight="520">专注 AI 产品的界面设计与交互体验</text>
+  <rect x="2" y="306" width="256" height="70" rx="35" fill="#292438"/>
+  <rect x="-1" y="301" width="256" height="70" rx="35" fill="#604dcc" stroke="#282539" stroke-width="3"/>
+  <text x="30" y="346" class="white" font-size="27" font-weight="600">进入作品集</text>
+  <path d="M192 348l24-24m-23 0h23v23" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
 </svg>
