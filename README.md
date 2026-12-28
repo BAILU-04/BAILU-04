@@ -1,60 +1,68 @@
-# 你好，我是柴佳丽 👋
+# 你好，我是柴佳丽
 
-<a href="https://bailu-04.github.io/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/BAILU-04/BAILU-04/01634db77a26f2616a58d4b071ffdacf47a803ce/assets/terminal-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/01634db77a26f2616a58d4b071ffdacf47a803ce/assets/terminal.svg" alt="柴佳丽 BAILU · 深圳 · AI 产品经理。点击打开作品集，体验 CinePilot、MioBot、AIPM Workbench 和暮钟食堂。"></picture></a>
+<a href="https://bailu-04.github.io/"><picture><source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/BAILU-04/BAILU-04/eb5d0740eb1fa02ea0c4bea380823ee89ce47875/assets/terminal-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/eb5d0740eb1fa02ea0c4bea380823ee89ce47875/assets/terminal.svg" alt="柴佳丽 BAILU · 深圳 · AI 产品经理。点击终端打开作品集，体验 CinePilot、MioBot、AIPM Workbench 和暮钟食堂。"></picture></a>
 
-<p>我围绕 AIGC 内容创作、AI 陪伴与 Agent 工作流做产品设计。<br>
+<p align="center">
+  <strong><a href="https://bailu-04.github.io/">作品集 ↗</a></strong> &nbsp;·&nbsp; <a href="#交互案例">交互案例</a> &nbsp;·&nbsp; <a href="#设计取舍">设计取舍</a>
+</p>
+
+<p>我围绕 <strong>AIGC 内容创作、AI 陪伴与 Agent 工作流</strong> 做产品设计。<br>
 近期在做漫剧创作工具和个人助手，重点打磨单镜改稿、跨会话记忆和对话提醒。<br>
 从用户反馈和失败案例出发，把方案做成<a href="https://bailu-04.github.io/#works">可以上手体验的原型</a>，再用同一组任务对比改动前后的效果。</p>
 
-## 交互案例 <sub>Selected work</sub>
+## 交互案例
 
-点击动图，进入作品集亲自体验。推荐先试 **[《海岸列车》](https://bailu-04.github.io/#case-cinepilot)**，改一句旁白，再连播四个镜头。
+点击动图，进入作品集亲自体验。推荐先试 **[《海岸列车》](https://bailu-04.github.io/#case-cinepilot)**，改一句字幕，再连播四个镜头。
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><strong>CinePilot</strong><br><sub>漫剧工作台 · AI 产品经理</sub></p>
+      <h3><a href="https://github.com/BAILU-04/CinePilot#readme">CinePilot</a></h3>
+      <p>漫剧工作台</p>
       <p><a href="https://bailu-04.github.io/#case-cinepilot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/demos/cinepilot.gif" alt="CinePilot 操作录屏。修改《海岸列车》第一句字幕，再连播四个镜头查看效果。点击亲自体验。"></a></p>
-      <p align="left">为避免改一句字幕就重做整段视频，我把字幕和画面分开，支持逐镜修改和撤销。</p>
-      <p align="left"><strong>样片实测</strong>　《午后的窗边》改字幕后，复用原画面导出 1080p 视频。</p>
-      <a href="https://bailu-04.github.io/#case-cinepilot"><strong>试改一句字幕 ↗</strong></a>
+      <p><a href="https://bailu-04.github.io/#case-cinepilot"><img src="https://raw.githubusercontent.com/BAILU-04/CinePilot/b55fc34edbe45654935f72d43a333de62426d381/docs/readme/tryCase.svg" width="134" alt="试改一句字幕，进入作品集体验"></a></p>
+      <p align="left"><strong>改一句字幕，要重新生成画面吗？</strong><br>我把字幕和画面分开，让编导可以逐镜改稿，也能单独撤销某一镜的修改。</p>
+      <p align="left"><strong>样片实测</strong>　《午后的窗边》沿用原画面改字幕，导出 1080p 成片。</p>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><strong>MioBot</strong><br><sub>AI 助手 · 产品负责人</sub></p>
+      <h3><a href="https://github.com/BAILU-04/MioBot#readme">MioBot</a></h3>
+      <p>AI 个人助手</p>
       <p><a href="https://bailu-04.github.io/#case-miobot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/01634db77a26f2616a58d4b071ffdacf47a803ce/assets/demos/miobot.gif" alt="MioBot 操作录屏。用对话补充提醒时间，暂停、恢复任务并模拟通知送达。点击亲自体验。"></a></p>
-      <p align="left">助手答应了却没设提醒。我让它先核对时间，建好任务再回复“已设置”。</p>
-      <p align="left"><strong>功能交付</strong>　同一条提醒能在电脑和手机上查看，重连也不会重复创建。</p>
-      <a href="https://bailu-04.github.io/#case-miobot"><strong>设置对话提醒 ↗</strong></a>
+      <p><a href="https://bailu-04.github.io/#case-miobot"><img src="https://raw.githubusercontent.com/BAILU-04/MioBot/259312a2e577bb5aa2a963be4e196c822cdef6b4/docs/readme/tryCase.svg" width="134" alt="试设一条提醒，进入作品集体验"></a></p>
+      <p align="left"><strong>助手答应了，提醒就设好了吗？</strong><br>我让助手先核对时间，缺信息就追问。任务建好后才回复“已设置”。</p>
+      <p align="left"><strong>跨端使用</strong>　电脑和手机共用同一条提醒，断线重连也不会重复创建。</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><strong>AIPM</strong><br><sub>研发工作台 · 项目发起人</sub></p>
+      <h3><a href="https://github.com/BAILU-04/AIPM-Workbench#readme">AIPM</a></h3>
+      <p>研发工作台</p>
       <p><a href="https://bailu-04.github.io/#case-aipm"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/01634db77a26f2616a58d4b071ffdacf47a803ce/assets/demos/aipm.gif" alt="AIPM Workbench 操作录屏。比较两种缺失信息处理规则，核对待办并完成 PRD 验收。点击亲自体验。"></a></p>
-      <p align="left">AI 写好初稿，团队还要判断能否交付。我把运行结果和人工验收分开记录，标出待复核项。</p>
-      <p align="left"><strong>产品交付</strong>　梳理 17 条需求，明确六个研发阶段的交付物和验收条件。</p>
-      <a href="https://bailu-04.github.io/#case-aipm"><strong>验收一份 PRD ↗</strong></a>
+      <p><a href="https://bailu-04.github.io/#case-aipm"><img src="https://raw.githubusercontent.com/BAILU-04/AIPM-Workbench/3b4cb22d8caed9e4624cc02a3c523c9388e2d39a/docs/readme/tryCase.svg" width="134" alt="验收一份 PRD，进入作品集体验"></a></p>
+      <p align="left"><strong>Agent 跑完了，产物就能交付吗？</strong><br>我梳理了 17 条需求，为六个研发阶段设计验收流程，区分“已运行”和“已验收”。</p>
+      <p align="left"><strong>版本验证</strong>　两次运行后，仍能查到旧版产物和待复核标记。</p>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><strong>暮钟食堂</strong><br><sub>经营游戏 · 玩法设计</sub></p>
+      <h3><a href="https://github.com/BAILU-04/duskbell-tavern#readme">暮钟食堂</a></h3>
+      <p>经营游戏</p>
       <p><a href="https://bailu-04.github.io/#case-duskbell"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/demos/duskbell.gif" alt="暮钟食堂 操作录屏。给肋排翻面、装盘，对比等候 10 秒和 50 秒的结账收益。点击亲自体验。"></a></p>
-      <p align="left">少赚了钱，是火候不对还是上菜太慢？我把顾客评价与账本明细关联，让玩家查清原因。</p>
-      <p align="left"><strong>单桌练习</strong>　火候不变，肋排晚送 40 秒，小费和奖金合计少了 25 铜钱。</p>
-      <a href="https://bailu-04.github.io/#case-duskbell"><strong>试烤一份肋排 ↗</strong></a>
+      <p><a href="https://bailu-04.github.io/#case-duskbell"><img src="https://raw.githubusercontent.com/BAILU-04/duskbell-tavern/67aab7057597b118b38718aa4cb158b394eda257/docs/readme/tryCase.svg" width="134" alt="对比两次结账，进入作品集体验"></a></p>
+      <p align="left"><strong>同一道菜，为什么这次赚得少？</strong><br>我把顾客反应和账本明细关联起来，让玩家查清原因。</p>
+      <p align="left"><strong>单桌对照</strong>　火候不变，肋排晚送 40 秒，净收益从 53 降到 28 铜钱。</p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <strong><a href="https://bailu-04.github.io/#works">浏览作品集 ↗</a></strong> &nbsp;·&nbsp; <a href="https://bailu-04.github.io/#notes">设计笔记</a> &nbsp;·&nbsp; <a href="https://bailu-04.github.io/#tools">工具箱</a>
-</p>
+## 设计取舍
 
-## 设计取舍 <sub>Design decisions</sub>
+> **信息不全时，AI 该先问，还是先做？**<br>我会先看猜错的代价。提醒时间猜错了，用户可能错过约定，助手得先问清楚。访谈里没提负责人，AI 可以先整理纪要，把缺项标出来。
 
-**信息不全时，AI 该先问，还是先做？** 我会先看出错的代价。提醒时间猜错了，用户可能错过约定，所以助手要先问清楚。访谈里没提负责人，AI 可以先整理纪要，把缺项标出来。
+展开问题，查看我负责的工作、取舍依据和验收方法。
 
 <details>
-<summary><strong>CinePilot</strong>　先做局部改稿，暂缓多人协作</summary>
+<summary><strong>CinePilot</strong>　为什么先做单镜改稿，暂缓多人协作？</summary>
+
+<sub>AI 产品经理 · 规划首版功能，制定改稿规则和验收标准</sub>
 
 编导已经选好镜头，只想改一句旁白。重新生成视频既要多花钱，又可能让角色的动作和上一镜接不上。
 
@@ -69,7 +77,9 @@
 </details>
 
 <details>
-<summary><strong>MioBot</strong>　用任务记录核对助手的承诺</summary>
+<summary><strong>MioBot</strong>　助手什么时候才能说“已设置”？</summary>
+
+<sub>产品负责人 · 梳理试用反馈，安排需求优先级，评审提醒流程</sub>
 
 助手说“好的，明天提醒你”，后台却没建任务。用户可能直到错过提醒才发现问题。
 
@@ -88,7 +98,9 @@
 </details>
 
 <details>
-<summary><strong>AIPM Workbench</strong>　让团队确认任务归属</summary>
+<summary><strong>AIPM Workbench</strong>　访谈没提负责人，待办该怎么处理？</summary>
+
+<sub>项目发起人、AI 产品经理 · 拆解研发任务，设计各阶段的验收流程</sub>
 
 “周五前小林要交新版原型。登录页文案也要改。”第二句没提负责人和截止日。沿用上一句，就可能把文案误派给小林。直接删掉，又会漏掉需求。
 
@@ -106,7 +118,9 @@
 </details>
 
 <details>
-<summary><strong>暮钟食堂</strong>　用两次结账找出收入差距</summary>
+<summary><strong>暮钟食堂</strong>　怎样区分火候和上菜速度对收入的影响？</summary>
+
+<sub>玩法设计 · 设计顾客反馈、结账明细与单桌对照练习</sub>
 
 一份肋排卖出去，收入却比上一单低。只显示总分，玩家很难判断下一单该盯紧火候，还是先给等得久的客人上菜。
 
@@ -125,7 +139,7 @@
 
 </details>
 
-## 更多作品 <sub>Explore</sub>
+## 更多作品
 
 - [百妖牌馆 · 十三张](https://bailu-04.github.io/#case-baiyao)　怎样让玩家一眼看清三墩牌的搭配？
 - [麦麦点餐挑战](https://bailu-04.github.io/#case-challenge)　先选单点或套餐，再揭晓整单价格。
@@ -139,3 +153,9 @@
 - **暮钟食堂**　[玩法介绍](https://github.com/BAILU-04/duskbell-tavern#readme) · [版本记录](https://github.com/BAILU-04/duskbell-tavern/blob/main/RELEASE_NOTES.md)
 
 </details>
+
+---
+
+<p align="center">
+  <strong><a href="https://bailu-04.github.io/#works">全部作品 ↗</a></strong> &nbsp;·&nbsp; <a href="https://bailu-04.github.io/#notes">设计笔记</a> &nbsp;·&nbsp; <a href="https://bailu-04.github.io/#tools">工具箱</a>
+</p>
