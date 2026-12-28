@@ -2,9 +2,9 @@
 
 <a href="https://bailu-04.github.io/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/BAILU-04/BAILU-04/01634db77a26f2616a58d4b071ffdacf47a803ce/assets/terminal-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/01634db77a26f2616a58d4b071ffdacf47a803ce/assets/terminal.svg" alt="柴佳丽 BAILU · 深圳 · AI 产品经理。点击打开作品集，体验 CinePilot、MioBot、AIPM Workbench 和暮钟食堂。"></picture></a>
 
-<p>我有产品设计背景，正在深圳寻找 <strong>AI 产品经理</strong> 的机会。<br>
-最近在做 AIGC 漫剧创作工具、个人 AI 助手和 Agent 工作台。<br>
-哪些事可以交给 AI，哪些决定要留给人？我把自己的答案做成了<a href="https://bailu-04.github.io/#works">可以亲手试的原型</a>。</p>
+<p>我围绕 AI 应用与 Agent 工作流做产品设计和原型验证。<br>
+近期在做 AIGC 漫剧创作工具、个人助手、AI 研发工作台和餐厅经营游戏。<br>
+从用户遇到的具体问题出发，把想法做成<a href="https://bailu-04.github.io/#works">可以上手体验的作品</a>，再根据试用反馈持续改进。</p>
 
 ## 交互案例 <sub>Selected work</sub>
 
