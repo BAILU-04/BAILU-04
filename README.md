@@ -8,13 +8,15 @@
 
 ## 交互案例 <sub>Selected work</sub>
 
-点「展开」可以直接在这里对比结果。点项目图进入三步演示，跟着高亮提示操作。
-
-<a href="https://bailu-04.github.io/#case-cinepilot"><img align="right" width="29%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/coast.webp" alt="《海岸列车》四张分镜，点击试改字幕"></a>
+以下是作品集里四个交互案例的操作录屏。点击动图可以亲自体验，点「展开」可以对比结果。
 
 ### [CinePilot](https://github.com/BAILU-04/CinePilot) <sub>AIGC 漫剧工作台</sub>
 
 画面里已经有海、有列车，旁白还要交代地点吗？我把字幕和镜头分开编辑，方便创作者来回试几种语气，单独撤销其中一句。
+
+<p align="center">
+  <a href="https://bailu-04.github.io/#case-cinepilot"><img width="600" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/demos/cinepilot.gif" alt="CinePilot 操作录屏。修改《海岸列车》第一句字幕，再连播四个镜头查看效果。点击亲自体验。"></a>
+</p>
 
 **[给《海岸列车》改字幕 →](https://bailu-04.github.io/#case-cinepilot)** · [实机界面](https://bailu-04.github.io/CinePilot/) · [导出验证](https://github.com/BAILU-04/CinePilot/blob/main/docs/verification.md)
 
@@ -30,13 +32,13 @@
 
 </details>
 
-<br clear="right">
-
-<a href="https://bailu-04.github.io/#case-miobot"><img align="right" width="29%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/miobot.webp" alt="MioBot 桌面端聊天与安排，点击设置模拟提醒"></a>
-
 ### [MioBot](https://github.com/BAILU-04/MioBot) <sub>个人 AI 助手</sub>
 
 “明天提醒我整理访谈纪要。”助手知道要做什么，却不知道几点提醒。我让它只追问缺少的时间，用户不用重说一遍。
+
+<p align="center">
+  <a href="https://bailu-04.github.io/#case-miobot"><img width="600" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/demos/miobot.gif" alt="MioBot 操作录屏。用对话补充提醒时间，暂停、恢复任务并模拟通知送达。点击亲自体验。"></a>
+</p>
 
 **[用对话设置提醒 →](https://bailu-04.github.io/#case-miobot)** · [运行说明](https://github.com/BAILU-04/MioBot#readme) · [功能边界](https://github.com/BAILU-04/MioBot/blob/main/docs/FEATURES.md)
 
@@ -53,13 +55,13 @@
 
 </details>
 
-<br clear="right">
-
-<a href="https://bailu-04.github.io/#case-aipm"><img align="right" width="29%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/aipm-workbench.webp" alt="AIPM Workbench 蓝图库，点击体验 PRD 验收"></a>
-
 ### [AIPM Workbench](https://github.com/BAILU-04/AIPM-Workbench) <sub>AI 产品研发工作台</sub>
 
 “周五前小林要交新版原型。登录页文案也要改。”第二条没说谁负责，我把决定权留给验收人，确认处理规则后再导出需求文档。
+
+<p align="center">
+  <a href="https://bailu-04.github.io/#case-aipm"><img width="600" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/demos/aipm.gif" alt="AIPM Workbench 操作录屏。比较两种缺失信息处理规则，核对待办并完成 PRD 验收。点击亲自体验。"></a>
+</p>
 
 **[验收一份 PRD →](https://bailu-04.github.io/#case-aipm)** · [任务回放](https://bailu-04.github.io/AIPM-Workbench/) · [版本验证](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/EVIDENCE.md)
 
@@ -75,13 +77,13 @@
 
 </details>
 
-<br clear="right">
-
-<a href="https://bailu-04.github.io/#case-duskbell"><img align="right" width="29%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/duskbell-live.webp" alt="暮钟食堂第二夜营业实机画面，点击试烤肋排"></a>
-
 ### [暮钟食堂](https://github.com/BAILU-04/duskbell-tavern) <sub>狩猎与餐厅经营</sub>
 
 同一份烤肋排，晚送 40 秒会少赚多少？我把客人当下的评价和打烊账本连起来，让玩家能看出下一单该先顾火候还是上菜速度。
+
+<p align="center">
+  <a href="https://bailu-04.github.io/#case-duskbell"><img width="600" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/demos/duskbell.gif" alt="暮钟食堂 操作录屏。给肋排翻面、装盘，对比等候 10 秒和 50 秒的结账收益。点击亲自体验。"></a>
+</p>
 
 **[试烤一份肋排 →](https://bailu-04.github.io/#case-duskbell)** · [试玩完整游戏](https://bailu-04.github.io/duskbell-tavern/) · [版本记录](https://github.com/BAILU-04/duskbell-tavern/blob/main/RELEASE_NOTES.md)
 
@@ -98,8 +100,6 @@
 晚送 40 秒，少赚 **25 铜钱**。小费少了 6，奖金少了 19。这里按作品集的单桌练习计算，未计入完整游戏的工资和损坏。
 
 </details>
-
-<br clear="right">
 
 ## 更多作品 <sub>Explore</sub>
 
