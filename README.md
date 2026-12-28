@@ -1,11 +1,11 @@
 # 你好，我是柴佳丽（BAILU）👋
 
-[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/portfolio-launch.svg?profile=duskbell)](https://bailu-04.github.io/)
+[![柴佳丽的个人工作台 · 自动播放的终端动画，点击进入个人网站](https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/portfolio-launch.svg?profile=cinepilot)](https://bailu-04.github.io/)
 
 <p align="center"><sub>终端动画会自动播放 · 点击进入柴佳丽的个人网站</sub></p>
 
-我做 AI 产品设计，关注金融营销内容创作、Agent 工作流和个人助手。<br>
-做 FinPilot AI 时，我从一次具体的改稿需求入手。运营选好了海报，怎样只换背景，保留原来的主体和排版？
+我做 AI 产品设计，关注视频创作、Agent 工作流和个人助手。<br>
+在 CinePilot 里，改一句字幕可以直接复用原片。需要重做某个镜头时，也能保留已经选好的其他镜头。
 
 🌐 [个人网站](https://bailu-04.github.io/) · 🐙 [GitHub](https://github.com/BAILU-04)
 
@@ -20,10 +20,10 @@
 把需求讨论、文件、代码执行与产物放在同一个工作台，支持产品开发、公司调研和视频创作。<br>
 [产品介绍与任务回放](https://bailu-04.github.io/AIPM-Workbench/)
 
-⛵ [**FinPilot AI**](https://github.com/BAILU-04/FinPilot-AI)<br>
-金融营销 AIGC 内容创作工作台。<br>
-用一场虚构的基金投教活动，体验文案选稿、海报局部修改、版本对比和视频分镜编排。复核后可以导出海报和文字稿。<br>
-[在线体验](https://bailu-04.github.io/FinPilot-AI/) · [产品设计](https://github.com/BAILU-04/FinPilot-AI/blob/main/docs/product.md)
+🎬 [**CinePilot**](https://github.com/BAILU-04/CinePilot)<br>
+面向漫剧和短片创作的 AI 视频工作台。<br>
+用节点画布组织角色、素材和分镜，逐镜选择版本，再到时间轴剪辑、加字幕和配乐，导出 MP4。<br>
+[实机界面预览](https://bailu-04.github.io/CinePilot/) · [本地运行](https://github.com/BAILU-04/CinePilot#本地运行)
 
 🤖 [**MioBot**](https://github.com/BAILU-04/MioBot)<br>
 把聊天、人设、记忆、联网和一次性提醒收进同一个界面的个人 AI 助手。<br>
@@ -44,7 +44,7 @@
 项目的使用说明、更新与实现记录，也整理在各自的仓库中。
 
 - [AIPM Workbench · 产品设计与能力验证](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/PRODUCT.md)
-- [FinPilot AI · 局部改稿与样例评审](https://github.com/BAILU-04/FinPilot-AI/blob/main/docs/review.md)
+- [CinePilot · 创作流程与验证记录](https://github.com/BAILU-04/CinePilot/blob/main/docs/verification.md)
 - [MioBot · 开发与验证说明](https://github.com/BAILU-04/MioBot/blob/main/docs/DEVELOPMENT.md)
 - [暮钟食堂 · 狩猎、出餐与顾客评价](https://github.com/BAILU-04/duskbell-tavern/blob/main/RELEASE_NOTES.md)
 
@@ -53,7 +53,7 @@
 ## About
 
 - AI 产品设计与 Agent 工作流
-- 金融营销 AIGC 与内容审核体验
+- AIGC 视频创作、分镜与剪辑
 - 个性化助手、记忆与任务体验
 - AI 游戏创作、经营玩法与交互设计
 
