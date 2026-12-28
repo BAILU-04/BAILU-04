@@ -1,6 +1,6 @@
 # 你好，我是柴佳丽 👋
 
-<a href="https://bailu-04.github.io/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/terminal-mobile.svg?v=cases4"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/terminal.svg?v=cases4" alt="柴佳丽 BAILU · 深圳 · AI 产品经理。点击打开作品集，体验 CinePilot、MioBot、AIPM Workbench 和暮钟食堂。"></picture></a>
+<a href="https://bailu-04.github.io/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/BAILU-04/BAILU-04/874aeb5761a941e309045a0f420b3524d4fc952c/assets/terminal-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/874aeb5761a941e309045a0f420b3524d4fc952c/assets/terminal.svg" alt="柴佳丽 BAILU · 深圳 · AI 产品经理。点击打开作品集，体验 CinePilot、MioBot、AIPM Workbench 和暮钟食堂。"></picture></a>
 
 我在深圳，正在寻找 **AI 产品经理** 的机会。我设计 AI 创作工具、个人助手和研发工作台，希望用户能保留 AI 做对的部分，只改出错的那一步。
 
