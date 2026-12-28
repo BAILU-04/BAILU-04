@@ -12,26 +12,34 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="middle">
-      <p><strong>CinePilot</strong><br><sub>AIGC 漫剧工作台</sub></p>
+    <td width="50%" align="center" valign="top">
+      <p><strong>CinePilot</strong><br><sub>漫剧工作台 · AI 产品经理</sub></p>
       <p><a href="https://bailu-04.github.io/#case-cinepilot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/demos/cinepilot.gif" alt="CinePilot 操作录屏。修改《海岸列车》第一句字幕，再连播四个镜头查看效果。点击亲自体验。"></a></p>
+      <p align="left">为避免改一句字幕就重做整段视频，我把字幕和画面分开，支持逐镜修改和撤销。</p>
+      <p align="left"><strong>样片实测</strong>　《午后的窗边》改字幕后，复用原画面导出 1080p 视频。</p>
       <a href="https://bailu-04.github.io/#case-cinepilot"><strong>试改一句字幕 ↗</strong></a>
     </td>
-    <td width="50%" align="center" valign="middle">
-      <p><strong>MioBot</strong><br><sub>个人 AI 助手</sub></p>
+    <td width="50%" align="center" valign="top">
+      <p><strong>MioBot</strong><br><sub>AI 助手 · 产品负责人</sub></p>
       <p><a href="https://bailu-04.github.io/#case-miobot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/01634db77a26f2616a58d4b071ffdacf47a803ce/assets/demos/miobot.gif" alt="MioBot 操作录屏。用对话补充提醒时间，暂停、恢复任务并模拟通知送达。点击亲自体验。"></a></p>
+      <p align="left">助手答应了却没设提醒。我让它先核对时间，建好任务再回复“已设置”。</p>
+      <p align="left"><strong>功能交付</strong>　同一条提醒能在电脑和手机上查看，重连也不会重复创建。</p>
       <a href="https://bailu-04.github.io/#case-miobot"><strong>设置对话提醒 ↗</strong></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="middle">
-      <p><strong>AIPM</strong><br><sub>AI 产品研发工作台</sub></p>
+    <td width="50%" align="center" valign="top">
+      <p><strong>AIPM</strong><br><sub>研发工作台 · 项目发起人</sub></p>
       <p><a href="https://bailu-04.github.io/#case-aipm"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/01634db77a26f2616a58d4b071ffdacf47a803ce/assets/demos/aipm.gif" alt="AIPM Workbench 操作录屏。比较两种缺失信息处理规则，核对待办并完成 PRD 验收。点击亲自体验。"></a></p>
+      <p align="left">AI 写好初稿，团队还要判断能否交付。我把运行结果和人工验收分开记录，标出待复核项。</p>
+      <p align="left"><strong>产品交付</strong>　梳理 17 条需求，明确六个研发阶段的交付物和验收条件。</p>
       <a href="https://bailu-04.github.io/#case-aipm"><strong>验收一份 PRD ↗</strong></a>
     </td>
-    <td width="50%" align="center" valign="middle">
-      <p><strong>暮钟食堂</strong><br><sub>狩猎与餐厅经营</sub></p>
+    <td width="50%" align="center" valign="top">
+      <p><strong>暮钟食堂</strong><br><sub>经营游戏 · 玩法设计</sub></p>
       <p><a href="https://bailu-04.github.io/#case-duskbell"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/main/assets/demos/duskbell.gif" alt="暮钟食堂 操作录屏。给肋排翻面、装盘，对比等候 10 秒和 50 秒的结账收益。点击亲自体验。"></a></p>
+      <p align="left">少赚了钱，是火候不对还是上菜太慢？我把顾客评价与账本明细关联，让玩家查清原因。</p>
+      <p align="left"><strong>单桌练习</strong>　火候不变，肋排晚送 40 秒，小费和奖金合计少了 25 铜钱。</p>
       <a href="https://bailu-04.github.io/#case-duskbell"><strong>试烤一份肋排 ↗</strong></a>
     </td>
   </tr>
