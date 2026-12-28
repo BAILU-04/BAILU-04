@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="664" height="680" viewBox="0 0 664 680" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">柴佳丽 BAILU 的作品集 · 点击打开</title>
-  <desc id="desc">深圳，AI 产品经理。项目依次是 CinePilot、MioBot、Mosslume 和暮钟食堂。</desc>
+  <desc id="desc">深圳，AI 产品经理。项目依次是 CinePilot、MioBot、AIPM Workbench 和暮钟食堂。</desc>
   <style>
     :root { color-scheme: light; }
     text { fill: #20364b; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace; font-size: 28px; }
     .cn { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
     .title { font-size: 22px; fill: #53687b; }
-    .prompt { font-weight: 600; fill: #2669ad; }
+    .prompt { font-weight: 600; fill: #2854be; }
     .user { font-size: 33px; font-weight: 650; }
     .role { font-size: 29px; font-weight: 500; fill: #3e566d; }
-    .num { fill: #247565; font-size: 27px; }
-    .name { font-size: 31px; font-weight: 650; }
-    .detail { fill: #50687e; font-size: 28px; }
-    .link { fill: #195fa8; font-size: 29px; font-weight: 600; }
+    .num { fill: #2657be; font-size: 27px; }
+    .name { font-size: 29px; font-weight: 650; }
+    .detail { fill: #50687e; font-size: 27px; }
+    .link { fill: #2452c9; font-size: 29px; font-weight: 600; }
     @media (prefers-reduced-motion: no-preference) {
       @keyframes reveal { from { transform: scaleX(0); } to { transform: scaleX(1); } }
       @keyframes show { from { opacity: 0; } to { opacity: 1; } }
@@ -51,22 +51,22 @@
   <g transform="translate(38 315)" class="print" style="--delay:1.00s">
     <text class="num">01</text>
     <text x="62" class="name">CinePilot</text>
-    <text x="278" class="cn detail">AIGC 漫剧工作台</text>
+    <text x="338" class="cn detail">改一句字幕</text>
   </g>
   <g transform="translate(38 373)" class="print" style="--delay:1.23s">
     <text class="num">02</text>
     <text x="62" class="name">MioBot</text>
-    <text x="278" class="cn detail">个人 AI 助手</text>
+    <text x="338" class="cn detail">设置对话提醒</text>
   </g>
   <g transform="translate(38 431)" class="print" style="--delay:1.46s">
     <text class="num">03</text>
-    <text x="62" class="name">Mosslume</text>
-    <text x="278" class="cn detail">AI 伙伴游戏原型</text>
+    <text x="62" class="name">AIPM Workbench</text>
+    <text x="338" class="cn detail">验收一份 PRD</text>
   </g>
   <g transform="translate(38 489)" class="print" style="--delay:1.69s">
     <text class="num">04</text>
     <text x="62" class="name cn">暮钟食堂</text>
-    <text x="278" class="cn detail">餐厅经营游戏</text>
+    <text x="338" class="cn detail">试烤一份肋排</text>
   </g>
   <g transform="translate(38 558)" class="print" style="--delay:1.96s">
     <text class="prompt">bailu@studio ~ %</text>
@@ -74,8 +74,8 @@
   </g>
   <g class="print" style="--delay:2.94s"><rect class="cursor" x="569" y="534" width="14" height="28" fill="#2565a5" rx="1"/></g>
   <g transform="translate(38 591)">
-    <rect width="588" height="60" rx="12" fill="#eaf3ff" stroke="#c7def7" stroke-width="1.5"/>
-    <text class="cn link" x="294" y="40" text-anchor="middle">点击终端，打开我的作品集</text>
-    <path d="M-12 41 10 19M-8 19H10V37" transform="translate(551 0)" fill="none" stroke="#2465ab" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect width="588" height="60" rx="12" fill="#edf2ff" stroke="#c7def7" stroke-width="1.5"/>
+    <text class="cn link" x="294" y="40" text-anchor="middle">打开作品集，体验四个交互案例</text>
+    <path d="M-12 41 10 19M-8 19H10V37" transform="translate(551 0)" fill="none" stroke="#2751be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
 </svg>
