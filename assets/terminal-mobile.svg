@@ -12,7 +12,7 @@
     .num { fill: #2657be; font-size: 27px; }
     .name { font-size: 29px; font-weight: 650; }
     .detail { fill: #50687e; font-size: 27px; }
-    .link { fill: #2452c9; font-size: 29px; font-weight: 600; }
+    .link { fill: #fff; font-size: 29px; font-weight: 600; }
     @media (prefers-reduced-motion: no-preference) {
       @keyframes reveal { from { transform: scaleX(0); } to { transform: scaleX(1); } }
       @keyframes show { from { opacity: 0; } to { opacity: 1; } }
@@ -74,8 +74,8 @@
   </g>
   <g class="print" style="--delay:2.94s"><rect class="cursor" x="569" y="534" width="14" height="28" fill="#2565a5" rx="1"/></g>
   <g transform="translate(38 591)">
-    <rect width="588" height="60" rx="12" fill="#edf2ff" stroke="#c7def7" stroke-width="1.5"/>
-    <text class="cn link" x="294" y="40" text-anchor="middle">打开作品集，体验四个交互案例</text>
-    <path d="M-12 41 10 19M-8 19H10V37" transform="translate(551 0)" fill="none" stroke="#2751be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect width="588" height="60" rx="12" fill="#2854c5"/>
+    <text class="cn link" x="294" y="41" text-anchor="middle" letter-spacing="1">打开完整作品集</text>
+    <path d="M-12 41 10 19M-8 19H10V37" transform="translate(551 0)" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
 </svg>
