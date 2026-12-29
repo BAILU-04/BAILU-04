@@ -20,7 +20,7 @@
     <td width="50%" align="center" valign="top">
       <h3><a href="https://github.com/BAILU-04/CinePilot#readme">CinePilot</a></h3>
       <p>漫剧工作台　<sub><a href="https://github.com/BAILU-04/CinePilot/releases/download/v0.1.1/CinePilot-0.1.1-macOS-arm64.dmg" title="CinePilot 0.1.1 · Apple 芯片 · macOS 14+ · 未公证">Mac 版 ↓</a></sub></p>
-      <p><a href="https://bailu-04.github.io/#case-cinepilot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/dba172decfb794a51b8f35b17a747550238a8a55/assets/demos/cinepilot.gif" alt="CinePilot · 修改《海岸列车》第一镜的字幕，连播四镜，查看读速并导出 SRT。点击亲自体验。"></a></p>
+      <p><a href="https://bailu-04.github.io/#case-cinepilot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/4ec60ba932acac4d3cff59bc4c9a21947b412551/assets/demos/cinepilot.gif" alt="CinePilot · 修改《海岸列车》第一镜的字幕，连播四镜，查看读速并导出 SRT。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-cinepilot"><img src="https://raw.githubusercontent.com/BAILU-04/CinePilot/b55fc34edbe45654935f72d43a333de62426d381/docs/readme/tryCase.svg" width="134" alt="试改一句字幕，进入作品集体验"></a></p>
       <p align="left"><strong>改一句字幕，要重新生成画面吗？</strong><br>我把字幕和画面分开保存。编导可以逐镜改稿，查看哪句读得最快，再交给剪辑师。</p>
       <p align="left"><strong>样片实测</strong>　复用原片导出 1080p 视频。另测四镜字幕，两种格式的时码一致。</p>
