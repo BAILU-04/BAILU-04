@@ -12,13 +12,14 @@
 
 ## 交互案例
 
-点击动图，进入作品集亲自体验。推荐先试 **[《海岸列车》](https://bailu-04.github.io/#case-cinepilot)**，改一句字幕，再连播四个镜头。
+点击动图，进入作品集亲自体验。推荐先试 **[《海岸列车》](https://bailu-04.github.io/#case-cinepilot)**，改一句字幕，再连播四个镜头。<br>
+<sub>Mac 预览版适用于 Apple 芯片，尚未通过 Apple 公证。其他设备可直接体验网页版。</sub>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <h3><a href="https://github.com/BAILU-04/CinePilot#readme">CinePilot</a></h3>
-      <p>漫剧工作台</p>
+      <p>漫剧工作台　<sub><a href="https://github.com/BAILU-04/CinePilot/releases/download/v0.1.1/CinePilot-0.1.1-macOS-arm64.dmg" title="CinePilot 0.1.1 · Apple 芯片 · macOS 14+ · 未公证">Mac 版 ↓</a></sub></p>
       <p><a href="https://bailu-04.github.io/#case-cinepilot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/dba172decfb794a51b8f35b17a747550238a8a55/assets/demos/cinepilot.gif" alt="CinePilot · 修改《海岸列车》第一镜的字幕，连播四镜，查看读速并导出 SRT。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-cinepilot"><img src="https://raw.githubusercontent.com/BAILU-04/CinePilot/b55fc34edbe45654935f72d43a333de62426d381/docs/readme/tryCase.svg" width="134" alt="试改一句字幕，进入作品集体验"></a></p>
       <p align="left"><strong>改一句字幕，要重新生成画面吗？</strong><br>我把字幕和画面分开保存。编导可以逐镜改稿，查看哪句读得最快，再交给剪辑师。</p>
@@ -26,7 +27,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h3><a href="https://github.com/BAILU-04/MioBot#readme">MioBot</a></h3>
-      <p>AI 个人助手</p>
+      <p>AI 个人助手　<sub><a href="https://github.com/BAILU-04/MioBot/releases/download/v0.7.1/MioBot-0.7.1-macOS-arm64.dmg" title="MioBot 0.7.1 · Apple 芯片 · macOS 13+ · 未公证">Mac 版 ↓</a></sub></p>
       <p><a href="https://bailu-04.github.io/#case-miobot"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/dba172decfb794a51b8f35b17a747550238a8a55/assets/demos/miobot.gif" alt="MioBot · 更正称呼、补充提醒时间，暂停再恢复，导出日历并模拟到点。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-miobot"><img src="https://raw.githubusercontent.com/BAILU-04/MioBot/259312a2e577bb5aa2a963be4e196c822cdef6b4/docs/readme/tryCase.svg" width="134" alt="试设一条提醒，进入作品集体验"></a></p>
       <p align="left"><strong>助手答应了，提醒就设好了吗？</strong><br>我让助手追问缺少的时间，建好任务再确认。用户能直接核对、改期或导出日历。</p>
@@ -36,7 +37,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3><a href="https://github.com/BAILU-04/AIPM-Workbench#readme">AIPM</a></h3>
-      <p>研发工作台</p>
+      <p>研发工作台　<sub><a href="https://github.com/BAILU-04/AIPM-Workbench/releases/download/v0.4.1/AIPM-Workbench-0.4.1-macOS-arm64.dmg" title="ORVYN 0.4.1 · Apple 芯片 · macOS 14+ · 未公证">Mac 版 ↓</a></sub></p>
       <p><a href="https://bailu-04.github.io/#case-aipm"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/dba172decfb794a51b8f35b17a747550238a8a55/assets/demos/aipm.gif" alt="AIPM Workbench · 对比两种处理规则，新增 2 项缺失提示，复核改动并对照两版 PRD。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-aipm"><img src="https://raw.githubusercontent.com/BAILU-04/AIPM-Workbench/3b4cb22d8caed9e4624cc02a3c523c9388e2d39a/docs/readme/tryCase.svg" width="134" alt="验收一份 PRD，进入作品集体验"></a></p>
       <p align="left"><strong>Agent 跑完了，产物就能交付吗？</strong><br>我梳理了 17 条需求，为六个阶段设计验收流程。改动数字和约束时，系统会提示复核。</p>
@@ -44,7 +45,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h3><a href="https://github.com/BAILU-04/Mosslume#readme">Mosslume</a></h3>
-      <p>AI 伙伴生存建造游戏</p>
+      <p>AI 伙伴生存建造游戏　<sub><a href="https://github.com/BAILU-04/Mosslume/releases/download/v0.5.3/Mosslume-0.5.3-macOS-arm64.dmg" title="Mosslume Play 0.5.3 · Apple 芯片 · macOS 13+ · 未公证">Mac 试玩 ↓</a></sub></p>
       <p><a href="https://bailu-04.github.io/#case-mosslume"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/dba172decfb794a51b8f35b17a747550238a8a55/assets/demos/mosslume.gif" alt="Mosslume 网页试玩 · 砍树、采石、请木匠开工，在第 26 步暂停并读档，盖好木屋后进屋。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-mosslume"><img src="https://raw.githubusercontent.com/BAILU-04/Mosslume/e381055617c1f5cec37b77593912c5c0c8b031bd/docs/readme/tryCase.svg" width="134" alt="和伙伴一起建房，进入作品集体验"></a></p>
       <p align="left"><strong>说好一起建个家，伙伴会动手吗？</strong><br>我让玩家看到木匠领料、铺地板、搭墙。临时离开，回来还能接着盖。</p>
@@ -144,12 +145,12 @@
 - [麦麦点餐挑战](https://bailu-04.github.io/#case-challenge)　先选单点或套餐，再揭晓整单价格。
 
 <details>
-<summary>运行与开发文档</summary>
+<summary>下载、安装与开发文档</summary>
 
-- **CinePilot**　[本地运行](https://github.com/BAILU-04/CinePilot#本地运行) · [验证记录](https://github.com/BAILU-04/CinePilot/blob/main/docs/verification.md)
-- **MioBot**　[开发记录](https://github.com/BAILU-04/MioBot/blob/main/docs/DEVELOPMENT.md) · [跨端连接](https://github.com/BAILU-04/MioBot/blob/main/docs/MOBILE.md)
-- **AIPM Workbench**　[产品设计](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/PRODUCT.md) · [版本验证](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/EVIDENCE.md)
-- **Mosslume**　[开发与来源](https://github.com/BAILU-04/Mosslume/blob/main/docs/DEVELOPMENT.md) · [建房验证](https://github.com/BAILU-04/Mosslume/tree/main/docs/cottage) · [营地任务验证](https://github.com/BAILU-04/Mosslume/tree/main/docs/camp)
+- **CinePilot**　[0.1.1 安装说明](https://github.com/BAILU-04/CinePilot/releases/tag/v0.1.1) · [本地运行](https://github.com/BAILU-04/CinePilot#本地运行) · [验证记录](https://github.com/BAILU-04/CinePilot/blob/main/docs/verification.md)
+- **MioBot**　[0.7.1 安装说明](https://github.com/BAILU-04/MioBot/releases/tag/v0.7.1) · [开发记录](https://github.com/BAILU-04/MioBot/blob/main/docs/DEVELOPMENT.md) · [跨端连接](https://github.com/BAILU-04/MioBot/blob/main/docs/MOBILE.md)
+- **AIPM Workbench**　[0.4.1 安装说明](https://github.com/BAILU-04/AIPM-Workbench/releases/tag/v0.4.1) · [产品设计](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/PRODUCT.md) · [版本验证](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/EVIDENCE.md)
+- **Mosslume**　[0.5.3 安装说明](https://github.com/BAILU-04/Mosslume/releases/tag/v0.5.3) · [开发与来源](https://github.com/BAILU-04/Mosslume/blob/main/docs/DEVELOPMENT.md) · [建房验证](https://github.com/BAILU-04/Mosslume/tree/main/docs/cottage) · [营地任务验证](https://github.com/BAILU-04/Mosslume/tree/main/docs/camp)
 
 </details>
 
