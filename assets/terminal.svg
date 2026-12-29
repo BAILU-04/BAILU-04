@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc" lang="zh-CN">
   <title id="title">柴佳丽 BAILU 的个人工作台 · 点击打开作品集</title>
-  <desc id="desc">深圳 · AI 产品经理。CinePilot 逐镜改稿、MioBot 对话提醒、AIPM Workbench 需求验收和 Mosslume 营地协作。点击终端进入交互案例。</desc>
+  <desc id="desc">深圳 · AI 产品经理。CinePilot 逐镜改稿、MioBot 对话提醒、AIPM Workbench 需求验收和 Mosslume 合作建房。点击终端进入交互案例。</desc>
   <style>
     :root { color-scheme: light; }
     text { font: 25px ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",monospace; fill:#405469 }
@@ -102,7 +102,7 @@
   <text class="activitiesLine task" x="621" y="428">需求验收</text>
   <path class="projectsLine" d="M936 373v59" stroke="#d1dce7" stroke-width="2"/>
   <text class="projectsLine project" x="1005" y="391">Mosslume</text>
-  <text class="activitiesLine task" x="1005" y="428">营地协作</text>
+  <text class="activitiesLine task" x="1005" y="428">合作建房</text>
   <g class="openLine" transform="translate(58 479)">
     <text class="prompt">bailu@studio ~ %</text>
     <g transform="translate(256 0)"><text clip-path="url(#code2)">open bailu.os</text></g>
