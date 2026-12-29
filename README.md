@@ -45,7 +45,7 @@
     <td width="50%" align="center" valign="top">
       <h3><a href="https://github.com/BAILU-04/Mosslume#readme">Mosslume</a></h3>
       <p>AI 伙伴生存建造游戏</p>
-      <p><a href="https://bailu-04.github.io/#case-mosslume"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/34043a4005b818dade879256e0af0bec4dad4923/assets/demos/mosslume.gif" alt="Mosslume 网页试玩。玩家砍树、采石，木匠搬料、铺地板、搭墙，天黑后推门进屋。点击亲自体验。"></a></p>
+      <p><a href="https://bailu-04.github.io/#case-mosslume"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/432d82bb469d8914abb17b660da228564b15130c/assets/demos/mosslume.gif" alt="Mosslume 网页试玩。玩家砍树、采石，木匠搬料、铺地板、搭墙，天黑后推门进屋。点击亲自体验。"></a></p>
       <p><a href="https://bailu-04.github.io/#case-mosslume"><img src="https://raw.githubusercontent.com/BAILU-04/Mosslume/e381055617c1f5cec37b77593912c5c0c8b031bd/docs/readme/tryCase.svg" width="134" alt="和伙伴一起建房，进入作品集体验"></a></p>
       <p align="left"><strong>说好一起建个家，伙伴会动手吗？</strong><br>我把建房拆成取料、搬运和施工。玩家能看到伙伴铺下每一块地板，也能随时叫停。</p>
       <p align="left"><strong>实机验证</strong>　暂停后，伙伴接着盖完木屋。65 次放置都与蓝图一致。</p>
