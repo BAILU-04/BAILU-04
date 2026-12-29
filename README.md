@@ -1,6 +1,6 @@
 # 你好，我是柴佳丽
 
-<a href="https://bailu-04.github.io/"><picture><source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/terminal-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/terminal.svg" alt="柴佳丽 BAILU · 深圳 · AI 产品经理。点击终端打开作品集，体验 CinePilot、MioBot、AIPM Workbench 和 Mosslume。"></picture></a>
+<a href="https://bailu-04.github.io/"><picture><source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/BAILU-04/BAILU-04/34043a4005b818dade879256e0af0bec4dad4923/assets/terminal-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/34043a4005b818dade879256e0af0bec4dad4923/assets/terminal.svg" alt="柴佳丽 BAILU · 深圳 · AI 产品经理。点击终端打开作品集，体验 CinePilot、MioBot、AIPM Workbench 和 Mosslume。"></picture></a>
 
 <p align="center">
   <strong><a href="https://bailu-04.github.io/">作品集 ↗</a></strong> &nbsp;·&nbsp; <a href="#交互案例">交互案例</a> &nbsp;·&nbsp; <a href="#设计取舍">设计取舍</a>
@@ -45,10 +45,10 @@
     <td width="50%" align="center" valign="top">
       <h3><a href="https://github.com/BAILU-04/Mosslume#readme">Mosslume</a></h3>
       <p>AI 伙伴生存建造游戏</p>
-      <p><a href="https://bailu-04.github.io/#case-mosslume"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/demos/mosslume.gif" alt="Mosslume 操作录屏。安排伙伴制作 6 份面包，交谈后继续，助手配送，读档核对。点击亲自体验。"></a></p>
-      <p><a href="https://bailu-04.github.io/#case-mosslume"><img src="https://raw.githubusercontent.com/BAILU-04/Mosslume/fae74937751ab2e9a2e4659f2d3d2778b1da372e/docs/readme/tryCase.svg" width="134" alt="安排伙伴做面包，进入作品集体验"></a></p>
-      <p align="left"><strong>伙伴送来的面包，是新做的吗？</strong><br>我把搬运和制作拆成两种指令，让玩家分别核对制作量和送达量。</p>
-      <p align="left"><strong>实机验证</strong>　主工用了 12 份面粉，新做 6 份面包，助手送达 6 份。</p>
+      <p><a href="https://bailu-04.github.io/#case-mosslume"><img width="100%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/34043a4005b818dade879256e0af0bec4dad4923/assets/demos/mosslume.gif" alt="Mosslume 网页试玩。玩家砍树、采石，木匠搬料、铺地板、搭墙，天黑后推门进屋。点击亲自体验。"></a></p>
+      <p><a href="https://bailu-04.github.io/#case-mosslume"><img src="https://raw.githubusercontent.com/BAILU-04/Mosslume/e381055617c1f5cec37b77593912c5c0c8b031bd/docs/readme/tryCase.svg" width="134" alt="和伙伴一起建房，进入作品集体验"></a></p>
+      <p align="left"><strong>说好一起建个家，伙伴会动手吗？</strong><br>我把建房拆成取料、搬运和施工。玩家能看到伙伴铺下每一块地板，也能随时叫停。</p>
+      <p align="left"><strong>实机验证</strong>　暂停后，伙伴接着盖完木屋。65 次放置都与蓝图一致。</p>
     </td>
   </tr>
 </table>
@@ -118,22 +118,23 @@
 </details>
 
 <details>
-<summary><strong>Mosslume</strong>　同样送来 6 份面包，为什么只有一次符合要求？</summary>
+<summary><strong>Mosslume</strong>　盖到一半叫停，伙伴会从哪里接着盖？</summary>
 
 <sub>产品负责人 · 规划首版体验，设计伙伴分工、交互反馈与验收标准</sub>
 
-玩家让伙伴准备晚餐，特意交代“新做 6 份面包”。来源箱里已有 7 份，留着明天出门用。只要把现货搬过去，目标箱照样能收到 6 份，但明天的干粮只剩 1 份。
+天快黑了。木匠已经铺好一半地板，我临时叫他停下。等我回来，最想确认的是地板还在不在、之前交给他的木料会不会再扣一次。
 
-我把“新做”和“送达”分开验收。AI 伙伴理解指令、申请工作，游戏检查材料、配方和权限。主工做好面包，助手只取本单的数量送到目标箱。
+我选了一间标准木屋来验证这次合作。伙伴可以商量计划，游戏根据实际放下的物件更新进度。玩家看看工地，就知道还差哪一步。
 
-| 同一份初始库存 | 剩余面粉 | 原有面包 | 本单新做 | 目标箱收到 |
-| --- | ---: | ---: | ---: | ---: |
-| 搬运到箱子 | 80 | 1 | 0 | 6 |
-| 制作并交付 | 68 | 7 | 6 | 6 |
+| 玩家操作 | 场景变化 | 怎么验收 |
+| --- | --- | --- |
+| 请木匠开工 | 伙伴领料，走到空地上铺地板 | 看到材料从箱子送到工地 |
+| 中途暂停 | 木匠停手，地板留在原处 | 暂停时进度不变，继续后从下一块开始 |
+| 推门进屋 | 屋里已经放好木床 | 对照蓝图核对物件，检查建房记忆是否重复 |
 
-**怎么验收**　先搬一次，再点「改试制作」。安排制作后找伙伴交谈，确认工作暂停。结束交谈后让助手送货，读档再核对一次。制作数据来自本地原型实测，搬运现货是网页里的对照练习。
+**实机验证**　本地原型只预置一套建材。暂停并恢复后，现场有 42 块地板、1 张床、21 面墙和 1 扇门，双方背包里的对应建材刚好用完。共同建房只记录了一次。网页试玩简化了领料和进屋操作，并加快了施工。
 
-**[安排伙伴做面包 →](https://bailu-04.github.io/#case-mosslume)** · [实机画面](https://github.com/BAILU-04/Mosslume#看看这个世界) · [验证记录](https://github.com/BAILU-04/Mosslume/tree/main/docs/camp) · [项目仓库](https://github.com/BAILU-04/Mosslume)
+**[和伙伴一起建房 →](https://bailu-04.github.io/#case-mosslume)** · [实机画面](https://github.com/BAILU-04/Mosslume#共同建房) · [验证记录](https://github.com/BAILU-04/Mosslume/tree/main/docs/cottage) · [项目仓库](https://github.com/BAILU-04/Mosslume)
 
 </details>
 
@@ -148,7 +149,7 @@
 - **CinePilot**　[本地运行](https://github.com/BAILU-04/CinePilot#本地运行) · [验证记录](https://github.com/BAILU-04/CinePilot/blob/main/docs/verification.md)
 - **MioBot**　[开发记录](https://github.com/BAILU-04/MioBot/blob/main/docs/DEVELOPMENT.md) · [跨端连接](https://github.com/BAILU-04/MioBot/blob/main/docs/MOBILE.md)
 - **AIPM Workbench**　[产品设计](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/PRODUCT.md) · [版本验证](https://github.com/BAILU-04/AIPM-Workbench/blob/main/docs/EVIDENCE.md)
-- **Mosslume**　[开发与来源](https://github.com/BAILU-04/Mosslume/blob/main/docs/DEVELOPMENT.md) · [营地任务验证](https://github.com/BAILU-04/Mosslume/tree/main/docs/camp)
+- **Mosslume**　[开发与来源](https://github.com/BAILU-04/Mosslume/blob/main/docs/DEVELOPMENT.md) · [建房验证](https://github.com/BAILU-04/Mosslume/tree/main/docs/cottage) · [营地任务验证](https://github.com/BAILU-04/Mosslume/tree/main/docs/camp)
 
 </details>
 
